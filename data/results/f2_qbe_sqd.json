@@ -1,0 +1,179 @@
+{
+  "basis": "STO-3G",
+  "data_kind": "normalized computational results",
+  "embedding": {
+    "fragment_count": 2,
+    "order": "BE1"
+  },
+  "geometry": {
+    "bond_distance_angstrom": 1.42
+  },
+  "provenance": {
+    "execution_environment": "Brown University Oscar cluster",
+    "slurm_job_ids": [
+      "7564012"
+    ],
+    "source_artifacts": [
+      {
+        "sha256": "sha256:b674feafb855bf6112d9161839fd352f304e00ec871efd748ff6f908130b6ced",
+        "workspace_path": "IEEE_revisions/experiments/f2_qbe_sqd_20261018/shot_sweep_C034/results/experiment_results.json"
+      }
+    ]
+  },
+  "results": {
+    "fci_be": {
+      "energy_ha": -196.0442447354365,
+      "error_mha_vs_full_fci": 5.0149165280970465
+    },
+    "full_fci": {
+      "energy_ha": -196.0492596519646
+    },
+    "qbe_sqd": {
+      "batches": 1,
+      "cases": [
+        {
+          "energy_ha": -196.04343400702876,
+          "error_mha_vs_fci_be": 0.8107284077425447,
+          "error_mha_vs_full_fci": 5.825644935839591,
+          "final_density_error": 3.1391422794513346e-10,
+          "seed": 11,
+          "selected_determinants": [
+            9
+          ],
+          "trajectory": [
+            {
+              "density_error": 0.009157764723694228,
+              "energy_ha": -196.04490062632647,
+              "evaluation": 0,
+              "potentials": [
+                0.0
+              ]
+            },
+            {
+              "density_error": 0.0030063881874458076,
+              "energy_ha": -196.0439103479374,
+              "evaluation": 1,
+              "potentials": [
+                0.010391655806593193
+              ]
+            },
+            {
+              "density_error": 1.4808177652980703e-06,
+              "energy_ha": -196.0434337736304,
+              "evaluation": 2,
+              "potentials": [
+                0.01547041355794323
+              ]
+            },
+            {
+              "density_error": 3.1391422794513346e-10,
+              "energy_ha": -196.04343400702876,
+              "evaluation": 3,
+              "potentials": [
+                0.015467913211455131
+              ]
+            }
+          ]
+        },
+        {
+          "energy_ha": -196.04343400702876,
+          "error_mha_vs_fci_be": 0.8107284077425447,
+          "error_mha_vs_full_fci": 5.825644935839591,
+          "final_density_error": 3.1391422794513346e-10,
+          "seed": 22,
+          "selected_determinants": [
+            9
+          ],
+          "trajectory": [
+            {
+              "density_error": 0.009157764723694228,
+              "energy_ha": -196.04490062632647,
+              "evaluation": 0,
+              "potentials": [
+                0.0
+              ]
+            },
+            {
+              "density_error": 0.0030063881874458076,
+              "energy_ha": -196.0439103479374,
+              "evaluation": 1,
+              "potentials": [
+                0.010391655806593193
+              ]
+            },
+            {
+              "density_error": 1.4808177652980703e-06,
+              "energy_ha": -196.0434337736304,
+              "evaluation": 2,
+              "potentials": [
+                0.01547041355794323
+              ]
+            },
+            {
+              "density_error": 3.1391422794513346e-10,
+              "energy_ha": -196.04343400702876,
+              "evaluation": 3,
+              "potentials": [
+                0.015467913211455131
+              ]
+            }
+          ]
+        },
+        {
+          "energy_ha": -196.04343400702876,
+          "error_mha_vs_fci_be": 0.8107284077425447,
+          "error_mha_vs_full_fci": 5.825644935839591,
+          "final_density_error": 3.1391422794513346e-10,
+          "seed": 33,
+          "selected_determinants": [
+            9
+          ],
+          "trajectory": [
+            {
+              "density_error": 0.009157764723694228,
+              "energy_ha": -196.04490062632647,
+              "evaluation": 0,
+              "potentials": [
+                0.0
+              ]
+            },
+            {
+              "density_error": 0.0030063881874458076,
+              "energy_ha": -196.0439103479374,
+              "evaluation": 1,
+              "potentials": [
+                0.010391655806593193
+              ]
+            },
+            {
+              "density_error": 1.4808177652980703e-06,
+              "energy_ha": -196.0434337736304,
+              "evaluation": 2,
+              "potentials": [
+                0.01547041355794323
+              ]
+            },
+            {
+              "density_error": 3.1391422794513346e-10,
+              "energy_ha": -196.04343400702876,
+              "evaluation": 3,
+              "potentials": [
+                0.015467913211455131
+              ]
+            }
+          ]
+        }
+      ],
+      "lucj_layers": 2,
+      "recovery_iterations": 5,
+      "samples_per_batch": 100000,
+      "shots_per_fragment_solve": 100000
+    }
+  },
+  "schema": "qbemol.paper-results.v1",
+  "system": "F2",
+  "validation": {
+    "note": "All three seeds converged to the same energy; Fig. 3(a) plots seed 11.",
+    "status": "accepted"
+  }
+}

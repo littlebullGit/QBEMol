@@ -1,0 +1,370 @@
+{
+  "basis": "STO-3G",
+  "data_kind": "normalized Brown Oscar computational results",
+  "noise_model": {
+    "average_infidelity_1q": 0.0005,
+    "average_infidelity_2q": 0.003,
+    "be_feedback": "noiseless energies and RDMs of the selected circuits at the fitted angles",
+    "depolarizing_lambda_1q": 0.001,
+    "depolarizing_lambda_2q": 0.004,
+    "noisy_steps": "operator-selection gradients and trial-circuit fits",
+    "qubit_layout": "linear",
+    "readout_flip_probability": 0.01
+  },
+  "provenance": {
+    "execution_environment": "Brown University Oscar cluster",
+    "slurm_job_ids": [
+      "8816554",
+      "9158580",
+      "9263661"
+    ],
+    "source_artifacts": [
+      {
+        "sha256": "sha256:c9473f7061651fd266243e955e0537bf97966359e8dad557a9621a51c354c8c5",
+        "workspace_path": "IEEE_revisions/experiments/h6_noisy_construction_be_20261110/result.json"
+      },
+      {
+        "sha256": "sha256:72e197386a06cfae973998defb8a918416093642057178d62637fbfb0ccf381f",
+        "workspace_path": "IEEE_revisions/experiments/f2_noisy_be_seed42_20261114/greedy/result.json"
+      },
+      {
+        "sha256": "sha256:4429e09b1591ebe4fe60a63a1fa65de8cf8d6ad5ef07fa684c5c981d7e5167cf",
+        "workspace_path": "IEEE_revisions/experiments/f2_noisy_be_seed42_20261114/lookahead/result.json"
+      }
+    ]
+  },
+  "schema": "qbemol.paper-results.v1",
+  "systems": {
+    "f2": {
+      "bond_distance_angstrom": 1.42,
+      "embedding": {
+        "fragment_count": 2,
+        "order": "BE1"
+      },
+      "fci_be_energy_ha": -196.04424473543665,
+      "full_fci_energy_ha": -196.04925965196458,
+      "max_operator_additions": 20,
+      "selectors": {
+        "greedy": {
+          "be_updates": 7,
+          "energy_ha": -196.09879898587636,
+          "error_mha_vs_fci_be": -54.55425043970763,
+          "error_mha_vs_full_fci": -49.539333911781114,
+          "final_density_error": 0.0050610229727485745,
+          "final_fragment_sequences": [
+            [
+              6,
+              5,
+              1,
+              2,
+              7,
+              0,
+              1,
+              2,
+              6,
+              1,
+              6,
+              7,
+              6,
+              1,
+              2,
+              1,
+              0,
+              1,
+              2,
+              1
+            ],
+            [
+              6,
+              5,
+              1,
+              2,
+              7,
+              0,
+              1,
+              2,
+              6,
+              1,
+              6,
+              7,
+              6,
+              1,
+              2,
+              1,
+              0,
+              1,
+              2,
+              1
+            ]
+          ],
+          "termination": "stalled",
+          "trajectory": [
+            {
+              "density_error": 0.2904375034196889,
+              "energy_ha": -196.01422739364625,
+              "iteration": 0
+            },
+            {
+              "density_error": 0.015829053546365657,
+              "energy_ha": -196.10266309249823,
+              "iteration": 1
+            },
+            {
+              "density_error": 0.001813610567584334,
+              "energy_ha": -196.09977366847266,
+              "iteration": 2
+            },
+            {
+              "density_error": 0.0015227034004645645,
+              "energy_ha": -196.09980774491194,
+              "iteration": 3
+            },
+            {
+              "density_error": 0.0013926339816396904,
+              "energy_ha": -196.09984620007089,
+              "iteration": 4
+            },
+            {
+              "density_error": 0.0050610229727485745,
+              "energy_ha": -196.09879898587636,
+              "iteration": 5
+            },
+            {
+              "density_error": 0.0050610229727485745,
+              "energy_ha": -196.09879898587636,
+              "iteration": 6
+            },
+            {
+              "density_error": 0.0050610229727485745,
+              "energy_ha": -196.09879898587636,
+              "iteration": 7
+            }
+          ]
+        },
+        "lookahead": {
+          "be_updates": 6,
+          "energy_ha": -196.08398702472604,
+          "error_mha_vs_fci_be": -39.74228928939283,
+          "error_mha_vs_full_fci": -34.72737276146631,
+          "final_density_error": 1.735425758653264e-07,
+          "final_fragment_sequences": [
+            [
+              2,
+              7,
+              1,
+              6,
+              0,
+              2,
+              7,
+              1,
+              6,
+              7,
+              6,
+              1,
+              2,
+              7,
+              1,
+              6,
+              7,
+              6,
+              2,
+              7
+            ],
+            [
+              7,
+              2,
+              6,
+              1,
+              5,
+              7,
+              2,
+              6,
+              1,
+              2,
+              1,
+              6,
+              7,
+              2,
+              6,
+              1,
+              2,
+              1,
+              7,
+              2
+            ]
+          ],
+          "termination": "converged",
+          "trajectory": [
+            {
+              "density_error": 0.30483804257561076,
+              "energy_ha": -196.0208057867322,
+              "iteration": 0
+            },
+            {
+              "density_error": 0.04973236712535822,
+              "energy_ha": -196.0929866219455,
+              "iteration": 1
+            },
+            {
+              "density_error": 0.009781765445309176,
+              "energy_ha": -196.0844242643017,
+              "iteration": 2
+            },
+            {
+              "density_error": 0.008413873496593283,
+              "energy_ha": -196.08340820992981,
+              "iteration": 3
+            },
+            {
+              "density_error": 0.0009975660182472978,
+              "energy_ha": -196.08409865404357,
+              "iteration": 4
+            },
+            {
+              "density_error": 0.0003203566196230412,
+              "energy_ha": -196.08402280815807,
+              "iteration": 5
+            },
+            {
+              "density_error": 1.735425758653264e-07,
+              "energy_ha": -196.08398702472604,
+              "iteration": 6
+            }
+          ]
+        }
+      },
+      "transpiler_seed": 42
+    },
+    "h6": {
+      "embedding": {
+        "fragment_count": 6,
+        "order": "BE2"
+      },
+      "fci_be_energy_ha": -3.0002526457436627,
+      "full_fci_energy_ha": -2.995565425831943,
+      "max_operator_additions": 3,
+      "selectors": {
+        "greedy": {
+          "be_updates": 2,
+          "energy_ha": -2.9959190925,
+          "error_mha_vs_fci_be": 4.333553243662802,
+          "error_mha_vs_full_fci": -0.3536666680568068,
+          "final_density_error": 2.6807279063234546e-08,
+          "final_fragment_sequences": [
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3
+            ],
+            [
+              2,
+              3,
+              3
+            ]
+          ],
+          "termination": "converged",
+          "trajectory": [
+            {
+              "density_error": 0.0001281067,
+              "energy_ha": -2.9958713178,
+              "iteration": 0
+            },
+            {
+              "density_error": 2.124114e-05,
+              "energy_ha": -2.9959188725,
+              "iteration": 1
+            },
+            {
+              "density_error": 2.680728e-08,
+              "energy_ha": -2.9959190925,
+              "iteration": 2
+            }
+          ]
+        },
+        "lookahead": {
+          "be_updates": 2,
+          "energy_ha": -2.9961808944,
+          "error_mha_vs_fci_be": 4.071751343662555,
+          "error_mha_vs_full_fci": -0.6154685680570537,
+          "final_density_error": 1.0515059978288832e-07,
+          "final_fragment_sequences": [
+            [
+              3,
+              1,
+              3
+            ],
+            [
+              3,
+              1,
+              3
+            ],
+            [
+              3,
+              1,
+              3
+            ],
+            [
+              3,
+              1,
+              3
+            ],
+            [
+              3,
+              1,
+              3
+            ],
+            [
+              3,
+              1,
+              3
+            ]
+          ],
+          "termination": "converged",
+          "trajectory": [
+            {
+              "density_error": 0.001927127,
+              "energy_ha": -2.9961306445,
+              "iteration": 0
+            },
+            {
+              "density_error": 0.0004032771,
+              "energy_ha": -2.9961724171,
+              "iteration": 1
+            },
+            {
+              "density_error": 1.051506e-07,
+              "energy_ha": -2.9961808944,
+              "iteration": 2
+            }
+          ]
+        }
+      },
+      "spacing_angstrom": 1.5,
+      "transpiler_seed": 281
+    }
+  },
+  "validation": {
+    "note": "Fig. 6 plots these trajectories.",
+    "status": "accepted"
+  }
+}

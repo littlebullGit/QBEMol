@@ -1,0 +1,226 @@
+{
+  "basis": "STO-3G",
+  "data_kind": "normalized Brown Oscar computational results",
+  "embedding": {
+    "active_window_policy": "W12",
+    "fragment_count": 2,
+    "order": "BE2"
+  },
+  "geometries": {
+    "1.30": {
+      "ccsdt_w12_energy_ha": -155.42789122950202,
+      "distance_angstrom": 1.3,
+      "error_mha_vs_ccsdt": {
+        "fci_be": 31.070060835048707,
+        "greedy": 36.3681119249577,
+        "lookahead": 36.561055667476694,
+        "qbe_sqd": 35.17805703631893
+      },
+      "fci_be_energy_ha": -155.39682116866697,
+      "qbe_sqd": {
+        "energy_ha": -155.3927131724657,
+        "error_mha_vs_fci_be": 4.107996201270225,
+        "final_density_error": 6.932496283695855e-07,
+        "trajectory": [
+          {
+            "density_error": 0.0016522814201813674,
+            "energy_ha": -155.3932672166254,
+            "evaluation": 0,
+            "potentials": [
+              0.0
+            ]
+          },
+          {
+            "density_error": 0.0007488897887881762,
+            "energy_ha": -155.39272092649836,
+            "evaluation": 1,
+            "potentials": [
+              0.0020475790915815213
+            ]
+          },
+          {
+            "density_error": 4.3958368808105774e-05,
+            "energy_ha": -155.39271836060243,
+            "evaluation": 2,
+            "potentials": [
+              0.001408969454878593
+            ]
+          },
+          {
+            "density_error": 6.032994704696648e-06,
+            "energy_ha": -155.39271310721443,
+            "evaluation": 3,
+            "potentials": [
+              0.0013691468038533466
+            ]
+          },
+          {
+            "density_error": 6.932496283695855e-07,
+            "energy_ha": -155.3927131724657,
+            "evaluation": 4,
+            "potentials": [
+              0.0013628119990309283
+            ]
+          }
+        ]
+      }
+    },
+    "1.54": {
+      "ccsdt_w12_energy_ha": -155.49017232235607,
+      "distance_angstrom": 1.54,
+      "error_mha_vs_ccsdt": {
+        "fci_be": 4.460055033717936,
+        "greedy": 9.205942854151772,
+        "lookahead": 9.2027683078868,
+        "qbe_sqd": 10.959552006141848
+      },
+      "fci_be_energy_ha": -155.48571226732236,
+      "qbe_sqd": {
+        "energy_ha": -155.47921277034993,
+        "error_mha_vs_fci_be": 6.499496972423913,
+        "final_density_error": 2.865263581952604e-12,
+        "trajectory": [
+          {
+            "density_error": 0.0010078894932110671,
+            "energy_ha": -155.4776389531321,
+            "evaluation": 0,
+            "potentials": [
+              0.0
+            ]
+          },
+          {
+            "density_error": 2.503228650851952e-05,
+            "energy_ha": -155.47917333840329,
+            "evaluation": 1,
+            "potentials": [
+              0.0009898615605479406
+            ]
+          },
+          {
+            "density_error": 6.792480920836397e-06,
+            "energy_ha": -155.47921266607747,
+            "evaluation": 2,
+            "potentials": [
+              0.0009658728145713255
+            ]
+          },
+          {
+            "density_error": 2.25210183835145e-06,
+            "energy_ha": -155.47921280490058,
+            "evaluation": 3,
+            "potentials": [
+              0.0009569394353980858
+            ]
+          },
+          {
+            "density_error": 2.865263581952604e-12,
+            "energy_ha": -155.47921277034993,
+            "evaluation": 4,
+            "potentials": [
+              0.0009591638475345447
+            ]
+          }
+        ]
+      }
+    },
+    "2.10": {
+      "ccsdt_w12_energy_ha": -155.40618362896484,
+      "distance_angstrom": 2.1,
+      "error_mha_vs_ccsdt": {
+        "fci_be": 27.26417915124557,
+        "greedy": 40.113640173927934,
+        "lookahead": 40.054637762949596,
+        "qbe_sqd": 49.7378005664757
+      },
+      "fci_be_energy_ha": -155.3789194498136,
+      "qbe_sqd": {
+        "energy_ha": -155.35644582839836,
+        "error_mha_vs_fci_be": 22.473621415230127,
+        "final_density_error": 1.7738165780656345e-07,
+        "trajectory": [
+          {
+            "density_error": 0.004807343636636929,
+            "energy_ha": -155.3507296487073,
+            "evaluation": 0,
+            "potentials": [
+              0.0
+            ]
+          },
+          {
+            "density_error": 0.000142269416839369,
+            "energy_ha": -155.35598720626544,
+            "evaluation": 1,
+            "potentials": [
+              0.0027109665047166704
+            ]
+          },
+          {
+            "density_error": 3.380366610628016e-06,
+            "energy_ha": -155.3564458418078,
+            "evaluation": 2,
+            "potentials": [
+              0.002633043721757663
+            ]
+          },
+          {
+            "density_error": 1.7738165780656345e-07,
+            "energy_ha": -155.35644582839836,
+            "evaluation": 3,
+            "potentials": [
+              0.0026348522213481365
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "geometry": {
+    "scanned_coordinate": "C2-C3 distance",
+    "source": "PubChem CID 7843 conformer 00001EA300000001"
+  },
+  "provenance": {
+    "execution_environment": "Brown University Oscar cluster",
+    "slurm_job_ids": [
+      "9595354",
+      "9595356",
+      "7578180",
+      "9595357"
+    ],
+    "source_artifacts": [
+      {
+        "sha256": "sha256:50365a1a16939330e2fc34c48a335a27aaa82b693d727e81c5e91781877f521f",
+        "workspace_path": "IEEE_revisions/experiments/butane_w12_scan_20261124/recovery/results/molecular_w12/9595354/molecular.json"
+      },
+      {
+        "sha256": "sha256:32f0e36eb96dd1218d4e55d27377816964a2d807665a26fcdc030bfdbde9e504",
+        "workspace_path": "IEEE_revisions/experiments/butane_w12_scan_20261124/recovery/results/1p30/9595356/production_11.json"
+      },
+      {
+        "sha256": "sha256:f32cdacf4ba36e744d3aa418a9bb78f55c1fdb7a822c31959f2309c48646b6aa",
+        "workspace_path": "IEEE_revisions/experiments/butane_ccsdt_sqd_20261018/results/production_11.json"
+      },
+      {
+        "sha256": "sha256:4396f38c05dc2f8c1a4b96242becd13db45d7c0ee71bcf848f39c70461090f7d",
+        "workspace_path": "IEEE_revisions/experiments/butane_w12_scan_20261124/recovery/results/2p10/9595357/production_11.json"
+      }
+    ]
+  },
+  "qbe_sqd_settings": {
+    "batches": 5,
+    "lucj_layers": 2,
+    "recovery_iterations": 5,
+    "samples_per_batch": 2500,
+    "seed": 11,
+    "shots_per_fragment_solve": 100000
+  },
+  "reference": {
+    "frozen": "11 lowest occupied and 7 highest virtual orbitals",
+    "method": "molecular RHF-CCSD(T), 12 electrons in the 12 frontier canonical orbitals"
+  },
+  "schema": "qbemol.paper-results.v1",
+  "system": "n-butane",
+  "validation": {
+    "note": "All three QBE-SQD runs met the 1e-6 density-matching tolerance. FCI-BE and ADAPT energies are those of n_butane.json.",
+    "status": "accepted"
+  }
+}

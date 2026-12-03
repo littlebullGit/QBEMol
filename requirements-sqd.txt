@@ -1,0 +1,11 @@
+chemcoord @ git+https://github.com/mcocdawc/chemcoord.git@e7c0369349a7704e4a5a61899ad85c80a74eb626
+ffsim==0.0.45
+h5py==3.16.0
+numpy==2.2.6
+pyscf==2.9.0
+qiskit==2.1.0
+qiskit-addon-sqd==0.11.0
+qiskit-aer==0.17.2
+qiskit-algorithms==0.4.0
+qiskit-nature==0.7.2
+scipy==1.17.1
